@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-14T01:04:00.058981+00:00",
+  "generated_at": "2026-12-15T06:46:54.937859+00:00",
   "overall_status": "failed",
   "definitions": {
     "live_health": "Endpoint/service health was probed. This does not mean every property has a matching record.",
@@ -24,14 +24,14 @@
       "live": true,
       "note": "Change-detection landing page for new Abstract of Ratables, equalization, residential statistics, tax-rate and related annual publications. A page change is an alert, not automatic approval of new data.",
       "health": {
-        "checked_at": "2026-12-14T01:03:46.196733+00:00",
+        "checked_at": "2026-12-15T06:46:47.544809+00:00",
         "healthcheck_url": "https://www.nj.gov/treasury/taxation/lpt/statdata.shtml",
         "http_status": 200,
         "content_type": "text/html",
-        "content_sha256": "92ab298503f96c49470dcd8cbddaa1fdb52353def073bfbc0e72a19c00901410",
+        "content_sha256": "f671f719a123b3d7e4af887bba9f1c677f4d3e8f1a787213769d77f394978fb9",
         "last_modified_header": null,
         "etag": null,
-        "latency_ms": 155,
+        "latency_ms": 90,
         "semantic_error": null
       }
     },
@@ -45,7 +45,7 @@
       "records_or_files": 564,
       "minimum": 550,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:43.904566+00:00",
+      "last_modified": "2026-12-15T06:46:45.787215+00:00",
       "cadence": "annual",
       "source_url": "https://www.nj.gov/treasury/taxation/pdf/lpt/CoefficientDeviations.pdf",
       "live": false
@@ -60,7 +60,7 @@
       "records_or_files": 558,
       "minimum": 500,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:44.195562+00:00",
+      "last_modified": "2026-12-15T06:46:46.046165+00:00",
       "cadence": "annual",
       "source_url": "https://www.nj.gov/treasury/taxation/lpt/statdata.shtml",
       "live": false
@@ -75,7 +75,7 @@
       "records_or_files": 10,
       "minimum": 8,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:43.830567+00:00",
+      "last_modified": "2026-12-15T06:46:45.722721+00:00",
       "cadence": "annual",
       "source_url": "https://www.nj.gov/treasury/taxation/lpt/lpt-appeal.shtml",
       "live": false
@@ -90,7 +90,7 @@
       "records_or_files": 567,
       "minimum": 500,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:44.182562+00:00",
+      "last_modified": "2026-12-15T06:46:46.035165+00:00",
       "cadence": "annual",
       "source_url": "https://www.nj.gov/treasury/taxation/lpt/statdata.shtml",
       "live": false
@@ -105,7 +105,7 @@
       "records_or_files": 536,
       "minimum": 350,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:44.182562+00:00",
+      "last_modified": "2026-12-15T06:46:46.035165+00:00",
       "cadence": "quarterly",
       "source_url": "https://www.nj.gov/treasury/taxation/lpt/sr1a.shtml",
       "live": false
@@ -120,7 +120,7 @@
       "records_or_files": 21,
       "minimum": 21,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:44.176562+00:00",
+      "last_modified": "2026-12-15T06:46:46.030165+00:00",
       "cadence": "quarterly",
       "source_url": "https://www.nj.gov/treasury/taxation/lpt/statdata.shtml",
       "live": false
@@ -135,7 +135,7 @@
       "records_or_files": 564,
       "minimum": 200,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:43.827567+00:00",
+      "last_modified": "2026-12-15T06:46:45.720160+00:00",
       "cadence": "annual",
       "source_url": "https://www.nj.gov/treasury/taxation/lpt/statdata.shtml",
       "live": false
@@ -150,7 +150,7 @@
       "records_or_files": 564,
       "minimum": 560,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:43.870566+00:00",
+      "last_modified": "2026-12-15T06:46:45.755160+00:00",
       "cadence": "annual",
       "source_url": "https://www.nj.gov/dca/dlgs/Property_Tax_info.shtml",
       "live": false
@@ -165,7 +165,7 @@
       "records_or_files": 564,
       "minimum": 564,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:43.908566+00:00",
+      "last_modified": "2026-12-15T06:46:45.791161+00:00",
       "cadence": "annual",
       "source_url": "https://www.nj.gov/dca/dlgs/taxabatementkit.shtml",
       "live": false
@@ -201,14 +201,14 @@
       "source_url": "https://data.nj.gov/Reference-Data/NJ-Construction-Permit-Data/w9se-dmra",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:50.504081+00:00",
+        "checked_at": "2026-12-15T06:46:48.575491+00:00",
         "healthcheck_url": "https://data.nj.gov/Reference-Data/NJ-Construction-Permit-Data/w9se-dmra",
         "http_status": 200,
         "content_type": "text/html; charset=utf-8",
-        "content_sha256": "a4f190ba7e57fa801029d7930d93de2331b075a51f820d18b6f2c9c2be072d2c",
+        "content_sha256": "ac872d22b153444a4913398d3c08f0cdb78db7eb7e6c94370b067411f38bf265",
         "last_modified_header": null,
-        "etag": "W/\"f053e6ed09fea192c2a7b213e04d2cee\"",
-        "latency_ms": 438,
+        "etag": "W/\"7e5fcc05ac7abd09c0f1fb8bafba86f6\"",
+        "latency_ms": 320,
         "semantic_error": null
       }
     },
@@ -227,14 +227,14 @@
       "source_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Environmental_NJEMS/MapServer/0",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:51.127497+00:00",
+        "checked_at": "2026-12-15T06:46:48.994636+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Environmental_NJEMS/MapServer/0?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "9b2e55b887698f9a6e74671d915c0743245df825df4631ac7c3a1ff533e8acd0",
         "last_modified_header": null,
         "etag": "\"e482fb66\"",
-        "latency_ms": 93,
+        "latency_ms": 94,
         "semantic_error": null
       }
     },
@@ -253,14 +253,14 @@
       "source_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Environmental/MapServer/40",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:51.309649+00:00",
+        "checked_at": "2026-12-15T06:46:49.132860+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Environmental/MapServer/40?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "ca6a2bc0d4b38adb97908fea6c8662e33a1b79fe9a2c0c5373c80efae4167a7a",
         "last_modified_header": null,
         "etag": "\"cdf4f3db\"",
-        "latency_ms": 85,
+        "latency_ms": 50,
         "semantic_error": null
       }
     },
@@ -279,14 +279,14 @@
       "source_url": "https://mapsdep.nj.gov/arcgis/rest/services/Applications/RSP_Query_Layers/MapServer/5",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:51.512401+00:00",
+        "checked_at": "2026-12-15T06:46:49.242944+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Applications/RSP_Query_Layers/MapServer/5?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "649cab79fbbfc22a3373e702e522d9944bfd80fa1ce9b41479403682937fde29",
         "last_modified_header": null,
         "etag": "\"88dc6932\"",
-        "latency_ms": 122,
+        "latency_ms": 78,
         "semantic_error": null
       }
     },
@@ -305,14 +305,14 @@
       "source_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Environmental_NJEMS/MapServer/9",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:51.728935+00:00",
+        "checked_at": "2026-12-15T06:46:49.365830+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Environmental_NJEMS/MapServer/9?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "19727637236f57473178cdaf64738172ae1687c0ea5353c387979c486683eaab",
         "last_modified_header": null,
         "etag": "\"e482fb66\"",
-        "latency_ms": 86,
+        "latency_ms": 56,
         "semantic_error": null
       }
     },
@@ -332,14 +332,14 @@
       "live": true,
       "warning": "Reference screening only; NJDEP states only promulgated 1:2400 Tidelands maps locate the legally valid riparian claim line.",
       "health": {
-        "checked_at": "2026-12-14T01:03:51.898934+00:00",
+        "checked_at": "2026-12-15T06:46:49.476097+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Hydrography/MapServer/30?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "87061b2e12d1056b971533d0de8a75c83afb85d82ef318fa49d2e16d67ab23bc",
         "last_modified_header": null,
         "etag": "\"b01f7c4c\"",
-        "latency_ms": 69,
+        "latency_ms": 47,
         "semantic_error": null
       }
     },
@@ -358,14 +358,14 @@
       "source_url": "https://mapsdep.nj.gov/arcgis/rest/services/Applications/RSP_Query_Layers/MapServer/6",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:52.096660+00:00",
+        "checked_at": "2026-12-15T06:46:49.634520+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Applications/RSP_Query_Layers/MapServer/6?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "ae339346833103af82f8c093adf29f95ee6357a1e42f89235ff22012f19928ab",
         "last_modified_header": null,
         "etag": "\"88dc6932\"",
-        "latency_ms": 84,
+        "latency_ms": 55,
         "semantic_error": null
       }
     },
@@ -384,14 +384,14 @@
       "source_url": "https://mapsdep.nj.gov/arcgis/rest/services/Applications/RSP_Query_Layers/MapServer/7",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:52.290029+00:00",
+        "checked_at": "2026-12-15T06:46:49.727279+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Applications/RSP_Query_Layers/MapServer/7?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "2f63b7ba967e87be41a0ec4ffe9885328f95bb56c5bbddf9deb6d485bda428fc",
         "last_modified_header": null,
         "etag": "\"88dc6932\"",
-        "latency_ms": 83,
+        "latency_ms": 51,
         "semantic_error": null
       }
     },
@@ -411,14 +411,14 @@
       "live": true,
       "warning": "Screening result only; regulatory mapping and written rules control.",
       "health": {
-        "checked_at": "2026-12-14T01:03:52.453311+00:00",
+        "checked_at": "2026-12-15T06:46:49.837950+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Hydrography/MapServer/43?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "e213ff7f73da1361213abdf094304e30f84fe8d7a49a43343e3230d89aaea1d2",
         "last_modified_header": null,
         "etag": "\"b01f7c4c\"",
-        "latency_ms": 136,
+        "latency_ms": 78,
         "semantic_error": null
       }
     },
@@ -437,14 +437,14 @@
       "source_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Hydrography/MapServer/48",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:52.690680+00:00",
+        "checked_at": "2026-12-15T06:46:49.970994+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Hydrography/MapServer/48?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "029d03885b33329c75a82bbccfde809d1b8151f86db5a0ffa339771eae0e68ef",
         "last_modified_header": null,
         "etag": "\"b01f7c4c\"",
-        "latency_ms": 91,
+        "latency_ms": 44,
         "semantic_error": null
       }
     },
@@ -464,14 +464,14 @@
       "live": true,
       "warning": "2012 reference data; not a regulatory wetlands delineation.",
       "health": {
-        "checked_at": "2026-12-14T01:03:52.894049+00:00",
+        "checked_at": "2026-12-15T06:46:50.056183+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Land_lu/MapServer/2?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "1253b8cb75f14b0dcc2aff92cf4767cdbeb56e5eca621b5e1a5f187dcdf56260",
         "last_modified_header": null,
         "etag": "\"a59cc5e3\"",
-        "latency_ms": 124,
+        "latency_ms": 36,
         "semantic_error": null
       }
     },
@@ -490,14 +490,14 @@
       "source_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Land/MapServer/79",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:53.150543+00:00",
+        "checked_at": "2026-12-15T06:46:50.173712+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Land/MapServer/79?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "325e3d09d80bf7c3e2c69b2a3c8fee4e31afcb15df328b3c5907a3cb325795e0",
         "last_modified_header": null,
         "etag": "\"1008420a\"",
-        "latency_ms": 96,
+        "latency_ms": 54,
         "semantic_error": null
       }
     },
@@ -517,14 +517,14 @@
       "live": true,
       "warning": "Screening data only. Layer metadata, mapped features and applicable professional/regulatory review control.",
       "health": {
-        "checked_at": "2026-12-14T01:03:53.326043+00:00",
+        "checked_at": "2026-12-15T06:46:50.269365+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Geology/MapServer?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "41561173ed8abe5e370a46f0e2c60ce6d5bf4ff581444c4a95a23e058dec3392",
         "last_modified_header": null,
         "etag": "\"53a1a172\"",
-        "latency_ms": 71,
+        "latency_ms": 38,
         "semantic_error": null
       }
     },
@@ -544,14 +544,14 @@
       "live": true,
       "warning": "Screening data only. Flood, wellhead and water-resource determinations require the governing map, rule or agency record.",
       "health": {
-        "checked_at": "2026-12-14T01:03:53.474918+00:00",
+        "checked_at": "2026-12-15T06:46:50.402536+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Hydrography/MapServer?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "b033a913707f86d1abb26a3fe179c51983ad73d5af0fb5aa16a017e5673a26b9",
         "last_modified_header": null,
         "etag": "\"b01f7c4c\"",
-        "latency_ms": 110,
+        "latency_ms": 102,
         "semantic_error": null
       }
     },
@@ -571,14 +571,14 @@
       "live": true,
       "warning": "Public screening context only; mapped historic, archaeological, wetlands and open-space features are not legal determinations.",
       "health": {
-        "checked_at": "2026-12-14T01:03:53.683681+00:00",
+        "checked_at": "2026-12-15T06:46:50.575034+00:00",
         "healthcheck_url": "https://mapsdep.nj.gov/arcgis/rest/services/Features/Land/MapServer?f=json",
         "http_status": 200,
         "content_type": "application/json; charset=UTF-8",
         "content_sha256": "02f5ef4ce607a6eb0ee9f8e2043220b18db98b75712854bfaf872725b4136ce1",
         "last_modified_header": null,
         "etag": "\"1008420a\"",
-        "latency_ms": 75,
+        "latency_ms": 36,
         "semantic_error": null
       }
     },
@@ -592,7 +592,7 @@
       "records_or_files": 564,
       "minimum": 50,
       "changed": false,
-      "last_modified": "2026-12-14T01:03:43.867566+00:00",
+      "last_modified": "2026-12-15T06:46:45.752160+00:00",
       "cadence": "annual",
       "source_url": "https://www.nj.gov/dca/dlps/hss/annualreporting/Affordable%20Housing%20Municipal%20Status%20Report%207-1-26.xlsx",
       "live": false
@@ -613,14 +613,14 @@
       "live": true,
       "warning": "DCA publishes the Fourth Round calculations as non-binding guidance. Watchdog presents published values and does not make a legal determination of municipal affordable-housing obligation.",
       "health": {
-        "checked_at": "2026-12-14T01:03:55.264491+00:00",
+        "checked_at": "2026-12-15T06:46:51.331874+00:00",
         "healthcheck_url": "https://www.nj.gov/dca/dlps/4th_Round_Numbers.shtml",
         "http_status": 200,
         "content_type": "text/html",
-        "content_sha256": "f1ceab58316f60d550b5a9e272d82bbf2e9b7d48dc680f85ce8aabdebde4eeb4",
+        "content_sha256": "d9d7444d08633a21738e51882c244dc9eb79822d10409f6f487c5fe352fdc8fd",
         "last_modified_header": null,
         "etag": null,
-        "latency_ms": 230,
+        "latency_ms": 70,
         "semantic_error": null
       }
     },
@@ -640,14 +640,14 @@
       "live": true,
       "warning": "Selected municipality-entered AHMS data; the DCA workbook states it is not comprehensive and is presented as-is without DCA accuracy certification. Watchdog does not infer legal compliance. HUD-subsidized units, LMI cost burden and affordable_units_pipeline remain unavailable from this workbook.",
       "health": {
-        "checked_at": "2026-12-14T01:03:55.623470+00:00",
+        "checked_at": "2026-12-15T06:46:51.454108+00:00",
         "healthcheck_url": "https://www.nj.gov/dca/dlps/hss/MuniStatusReporting.shtml",
         "http_status": 200,
         "content_type": "text/html",
-        "content_sha256": "4ebc760e3bfee369fc7b8b455168747cb1dc24cbe55893fb91c3ec86d9c437cc",
+        "content_sha256": "5386ca6ffdc11340b86da1cb8ba7f4a7b4e20b9b051d9d8424c174535c2c6056",
         "last_modified_header": null,
         "etag": null,
-        "latency_ms": 168,
+        "latency_ms": 142,
         "semantic_error": null
       }
     },
@@ -667,14 +667,14 @@
       "live": true,
       "warning": "Viewer as of 2025-08-21; 2024 is the workbook-designated latest published annual data year. 2025 placeholder columns are not treated as published annual observations. Permit/development facts are not legal, zoning, code-compliance, construction-completion, appraisal, lending, insurance, eligibility, or transaction determinations.",
       "health": {
-        "checked_at": "2026-12-14T01:03:56.364039+00:00",
+        "checked_at": "2026-12-15T06:46:51.741703+00:00",
         "healthcheck_url": "https://www.nj.gov/dca/codes/reporter/Development_Trend_Viewer.xlsb",
         "http_status": 200,
         "content_type": "text/plain",
         "content_sha256": "0c65840e9c88c2cd3244532e19faf3daa640b9d2126d32e8a6019bd5ec257c69",
         "last_modified_header": "Thu, 28 Aug 2025 13:02:38 GMT",
         "etag": "\"9c3feb-68b0536e\"",
-        "latency_ms": 249,
+        "latency_ms": 188,
         "semantic_error": null
       }
     },
@@ -694,14 +694,14 @@
       "live": true,
       "note": "2025 remains the latest statewide General Tax Rate table listed by NJ Division of Taxation as of 2026-09-22. Do not label a projected 2026 rate as published.",
       "health": {
-        "checked_at": "2026-12-14T01:03:56.764740+00:00",
+        "checked_at": "2026-12-15T06:46:52.001932+00:00",
         "healthcheck_url": "https://www.nj.gov/treasury/taxation/lpt/statdata.shtml",
         "http_status": 200,
         "content_type": "text/html",
-        "content_sha256": "7822b63197be2e4cd578119b6bbeca1c3600937006c0b9925f53117eb536e060",
+        "content_sha256": "e851a49bb7b4e3f2f18a8a753b5410bc79442165e05e3fd0d6773831961e306a",
         "last_modified_header": null,
         "etag": null,
-        "latency_ms": 136,
+        "latency_ms": 331,
         "semantic_error": null
       }
     },
@@ -721,14 +721,14 @@
       "live": true,
       "note": "Certified for use in tax year 2026; amended by NJ Tax Court January 30, 2026.",
       "health": {
-        "checked_at": "2026-12-14T01:03:57.161753+00:00",
+        "checked_at": "2026-12-15T06:46:52.870962+00:00",
         "healthcheck_url": "https://nj.gov/treasury/taxation/pdf/lpt/chap123/2026CH123.pdf",
         "http_status": 200,
         "content_type": "application/pdf",
         "content_sha256": "2d2e7257a179eab0334923441f05790c925773df4849d008ef92dd61b6b78df5",
         "last_modified_header": "Tue, 03 Mar 2026 12:58:23 GMT",
         "etag": "\"51593-69a6daef\"",
-        "latency_ms": 204,
+        "latency_ms": 668,
         "semantic_error": null
       }
     },
@@ -747,14 +747,14 @@
       "source_url": "https://www.nj.gov/treasury/taxation/pdf/lpt/2026StateEq.pdf",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:57.861946+00:00",
+        "checked_at": "2026-12-15T06:46:53.830155+00:00",
         "healthcheck_url": "https://www.nj.gov/treasury/taxation/pdf/lpt/2026StateEq.pdf",
         "http_status": 200,
         "content_type": "application/pdf",
         "content_sha256": "db5f050acd35e718b3ea35d675de3059dc18f9e653f54e3dd0ad4d0a5a1199de",
         "last_modified_header": "Wed, 22 Jul 2026 14:17:42 GMT",
         "etag": "\"188c78-6a60d106\"",
-        "latency_ms": 624,
+        "latency_ms": 145,
         "semantic_error": null
       }
     },
@@ -774,14 +774,14 @@
       "live": true,
       "note": "NJ currently exposes 2026 county equalization tables.",
       "health": {
-        "checked_at": "2026-12-14T01:03:59.003161+00:00",
+        "checked_at": "2026-12-15T06:46:54.076073+00:00",
         "healthcheck_url": "https://www.nj.gov/treasury/taxation/lpt/county_equalized.shtml",
         "http_status": 200,
         "content_type": "text/html",
-        "content_sha256": "9bb21ccec137b570fd8101fa49ac1fbc97738c4ada32fb8ffe4bf9bdccd32f89",
+        "content_sha256": "95fc471e25a5333e0556494f22a628c5453446343af86ca9f5743a4b89cc41d6",
         "last_modified_header": null,
         "etag": null,
-        "latency_ms": 199,
+        "latency_ms": 112,
         "semantic_error": null
       }
     },
@@ -800,14 +800,14 @@
       "source_url": "https://www.nj.gov/treasury/taxation/lpt/statdata.shtml",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:59.383466+00:00",
+        "checked_at": "2026-12-15T06:46:54.283726+00:00",
         "healthcheck_url": "https://www.nj.gov/treasury/taxation/lpt/statdata.shtml",
         "http_status": 200,
         "content_type": "text/html",
-        "content_sha256": "c5cff163d8f7833d71303c41c63a33864d36126ebb00bbc2cbd1723a40f12353",
+        "content_sha256": "4c6af3f3dc759c631a35fbfb7120c662d7eeebfed02c7728c1a0fc398f008d2b",
         "last_modified_header": null,
         "etag": null,
-        "latency_ms": 137,
+        "latency_ms": 75,
         "semantic_error": null
       }
     },
@@ -827,14 +827,14 @@
       "live": true,
       "note": "2026 User-Friendly Budget Database is published; use it for levy/budget context, not as a certified parcel tax rate.",
       "health": {
-        "checked_at": "2026-12-14T01:03:59.644223+00:00",
+        "checked_at": "2026-12-15T06:46:54.476849+00:00",
         "healthcheck_url": "https://www.nj.gov/dca/dlgs/programs/mc_budgets.shtml",
         "http_status": 200,
         "content_type": "text/html",
-        "content_sha256": "68a153744e9e1d1d15a322403c0e734a93c622491bee0088cfff83cca33097b9",
+        "content_sha256": "aef8c9ef30f674d76028eb4614df23a9e40b14e5ef776752b90501e47b7a4ab2",
         "last_modified_header": null,
         "etag": null,
-        "latency_ms": 180,
+        "latency_ms": 124,
         "semantic_error": null
       }
     },
@@ -853,14 +853,14 @@
       "source_url": "https://www.nj.gov/dca/dlgs/Fast.shtml",
       "live": true,
       "health": {
-        "checked_at": "2026-12-14T01:03:59.934609+00:00",
+        "checked_at": "2026-12-15T06:46:54.833778+00:00",
         "healthcheck_url": "https://www.nj.gov/dca/dlgs/Fast.shtml",
         "http_status": 200,
         "content_type": "text/html",
-        "content_sha256": "21685576874bd785a104369cb5710cc2430c72fc30e2f08b2e5c4da4f59b8459",
+        "content_sha256": "bea315769bb80e4a35b90099930d669e95c00eb627e4215018c82e0324264ec5",
         "last_modified_header": null,
         "etag": null,
-        "latency_ms": 124,
+        "latency_ms": 104,
         "semantic_error": null
       }
     }
@@ -869,12 +869,12 @@
     {
       "dataset": "cod-history",
       "stage": "refresh",
-      "error": "Command '['node', 'property/scripts/parse-cod-pdf.js', '/tmp/njptr-refresh-bm2xlsz2/source.download']' returned non-zero exit status 1."
+      "error": "Command '['node', 'property/scripts/parse-cod-pdf.js', '/tmp/njptr-refresh-8317bobg/source.download']' returned non-zero exit status 1."
     },
     {
       "dataset": "affordable-housing-status",
       "stage": "refresh",
-      "error": "Command '['python3', 'property/scripts/parse_affordable_housing.py', '/tmp/njptr-refresh-2lxolx3l/source.download', 'property/data/affordable-housing.json']' returned non-zero exit status 1."
+      "error": "Command '['python3', 'property/scripts/parse_affordable_housing.py', '/tmp/njptr-refresh-p0w5reaa/source.download', 'property/data/affordable-housing.json']' returned non-zero exit status 1."
     }
   ]
 }
