@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "updated_at": "2026-12-25T16:40:10.163812+00:00",
+  "updated_at": "2026-12-26T15:45:11.674910+00:00",
   "releases": [
+    {
+      "version": "data-2026-12-26",
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T15:45:11.674910+00:00",
+      "title": "Automated state-data refresh",
+      "category": "Data",
+      "status": "Completed",
+      "summary": "State-data sources refreshed; configured local coverage and live-source health evidence was regenerated.",
+      "links": [
+        "/property/updates"
+      ],
+      "files": [
+        "construction-permits-live",
+        "nj-dca-fourth-round-affordable",
+        "nj-dca-affordable-housing",
+        "nj-dca-ufb-2026",
+        "nj-dca-fast-2026"
+      ],
+      "impact": {
+        "html": 0,
+        "css": 0,
+        "javascript": 0,
+        "data": 5,
+        "navigation": 0
+      }
+    },
     {
       "version": "data-2026-12-25",
       "date": "2026-12-25",
